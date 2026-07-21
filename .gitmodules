@@ -10,3 +10,6 @@
 [submodule "actions-internal"]
 	path = actions-internal
 	url = git@github.com:KoalaVim/actions-internal.git
+[submodule "KoalaConfig.template"]
+	path = KoalaConfig.template
+	url = git@github.com:KoalaVim/KoalaConfig.template.git

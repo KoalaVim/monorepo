@@ -19,6 +19,16 @@ This monorepo contains the repositories that make up the KoalaVim ecosystem.
 - **Health checks** — Verifies that all required dependencies are available and functional within an environment.
 - **Configuration delivery** — Passes the path to the user's configuration file so KoalaVim can load it.
 
+### KoalaConfig.template — The Starter Config
+
+`KoalaConfig.template` is the example starter configuration for KoalaVim. It serves as a template repository that new users can clone or fork to bootstrap their personal KoalaVim setup.
+
+**Responsibilities:**
+
+- **Getting-started experience** — Provides a working configuration out of the box so users can start using KoalaVim immediately.
+- **Configuration examples** — Demonstrates how to use the KoalaVim JSON configuration system with practical defaults.
+- **Customization reference** — Acts as a living example of how to structure a user config, add custom plugins, keymaps, and per-repo overrides.
+
 ### KoalaVim — The Editor
 
 KoalaVim is a batteries-included Neovim distribution. It owns everything that happens inside the editor.
